@@ -1,4 +1,4 @@
-🕒 آخرین به‌روزرسانی: 2026-12-04 02:26
+🕒 آخرین به‌روزرسانی: 2026-12-04 15:40
 Free VIP servers are only on Telegram.
 
 # 🚀 Free V2Ray Configs
