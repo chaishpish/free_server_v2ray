@@ -1,6 +1,8 @@
 🕒 آخرین به‌روزرسانی: 2026-12-06 08:27
 Free VIP servers are only on Telegram.
-website : https://freecode.ct.ws/
+
+سرورهای وی آی پی فقط تلگرام
+ https://freecode.ct.ws/
 # 🚀 Free V2Ray Configs
 
 ### Daily Updated V2Ray / VLESS / VMess / Trojan Servers
