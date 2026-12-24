@@ -1,7 +1,7 @@
 🕒 آخرین به‌روزرسانی: 2026-12-24 07:44
 Free VIP servers are only on Telegram.
 
-سرورهای وی آی پی فقط تلگرام
+سرورهای وی آی پی رایگان فقط تلگرام
  https://freecode.ct.ws/
 # 🚀 Free V2Ray Configs
 
