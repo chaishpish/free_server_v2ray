@@ -1,8 +1,8 @@
 🕒 آخرین به‌روزرسانی: 2026-12-29 08:51
 Free VIP servers are only on Telegram.
 
-سرورهای  گیت هاب روی نت خانگی  خوب داره جواب میده برای نت موبایل از مینی اپ تلگرام استفاده کنید
- https://freecode.ct.ws/
+https://t.me/TFMTProto سرور های تانل در تلگرام 
+
 # 🚀 Free V2Ray Configs
 
 ### Daily Updated V2Ray / VLESS / VMess / Trojan Servers
