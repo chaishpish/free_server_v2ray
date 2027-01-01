@@ -1,4 +1,4 @@
-🕒 آخرین به‌روزرسانی: 2026-12-31 07:57
+🕒 آخرین به‌روزرسانی: 2027-01-01 08:14
 Free VIP servers are only on Telegram.
 
 https://t.me/TFMTProto سرور های تانل در تلگرام 
